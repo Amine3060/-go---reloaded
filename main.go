@@ -19,6 +19,8 @@ func main() {
 
 	result := processHex(string(data))
 	result = processBin(result)
+	result = processUp(result)
+
 	err = os.WriteFile(os.Args[2], []byte(result), 0644)
 	if err != nil {
 		fmt.Println("Error:", err)
