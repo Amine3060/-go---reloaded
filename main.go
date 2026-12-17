@@ -7,7 +7,7 @@ import (
 
 func main() {
 	if len(os.Args) != 3 {
-		fmt.Println("Usage: go run . input.txt output.txt")
+		fmt.Println("Il manque un fichier")
 		os.Exit(1)
 	}
 
@@ -27,5 +27,5 @@ func main() {
 		os.Exit(1)
 	}
 
-	fmt.Println("File copied successfully!")
+	fmt.Println("c'est bon ta copier")
 }
