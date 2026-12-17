@@ -9,3 +9,10 @@ func TestConvertHex(t *testing.T) {
 		t.Errorf("Attendu 30, obtenu %s", result)
 	}
 }
+func TestConvertBin(t *testing.T) {
+	result := convertBin("10")
+
+	if result != "2" {
+		t.Errorf("Attendu 2, obtenu %s", result)
+	}
+}
