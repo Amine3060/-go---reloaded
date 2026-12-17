@@ -17,7 +17,8 @@ func main() {
 		os.Exit(1)
 	}
 
-	err = os.WriteFile(os.Args[2], data, 0644)
+	result := processHex(string(data))
+	err = os.WriteFile(os.Args[2], []byte(result), 0644)
 	if err != nil {
 		fmt.Println("Error:", err)
 		os.Exit(1)
